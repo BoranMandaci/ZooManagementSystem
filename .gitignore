@@ -399,3 +399,8 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# Access lock files and Microsoft Office temporary files
+*.laccdb
+*.ldb
+~$*
