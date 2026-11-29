@@ -7,7 +7,7 @@ namespace ZooManagementApp
 {
     public partial class Form1 : Form
     {
-        string baglantiCumlesi = @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=ZooManagement.accdb;";
+        string baglantiCumlesi = @"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=ZooManagementSystem.accdb;";
 
         public Form1()
         {
